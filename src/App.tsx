@@ -106,7 +106,7 @@ export const App: React.FC = () => {
     <div className="app-root">
       <div className="sidebar">
         <div className="sidebar-header">
-          <div className="app-title">max</div>
+          <div className="app-title">Eugene</div>
           <div className="user-avatar">ME</div>
         </div>
 
